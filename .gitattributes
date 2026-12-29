@@ -1,0 +1,2 @@
+# Templates are larger than the Python code, so leave them out of the language bar.
+*.html linguist-detectable=false
